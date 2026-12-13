@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #060911;
+  color: #f7f5ef;
+  overflow-x: hidden;
+}
+
+/* Subtle paper grain for dispatch surfaces */
+.paper-texture {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 3px 3px;
+}
+
+/* Warm candlelight glow behind the central workshop stage */
+.workshop-glow {
+  background:
+    radial-gradient(
+      ellipse 55% 40% at 50% 24%,
+      rgba(232, 182, 90, 0.09),
+      rgba(24, 37, 64, 0.16) 50%,
+      transparent 78%
+    ),
+    radial-gradient(
+      ellipse 70% 50% at 50% 100%,
+      rgba(16, 26, 44, 0.55),
+      transparent 70%
+    );
+}
+
+/* Thin themed scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080d18;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b2844;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2b3f69;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
